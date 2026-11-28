@@ -6,6 +6,8 @@ The module ships two storefront templates: an Alpine.js template for Hyva and a 
 
 Product page: [kishansavaliya.com/magento-2-price-drop-alert.html](https://kishansavaliya.com/magento-2-price-drop-alert.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ![Guest subscribe form on the product page](docs/images/storefront-guest-form.png)
 
 ## Features
@@ -217,7 +219,7 @@ Disabling the module leaves the `panth_price_alert` table and the `pricedropaler
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-price-drop-alert.html](https://kishansavaliya.com/magento-2-price-drop-alert.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-price-drop-alert/issues](https://github.com/mage2sk/module-price-drop-alert/issues)
 
