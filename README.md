@@ -219,7 +219,7 @@ Disabling the module leaves the `panth_price_alert` table and the `pricedropaler
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-price-drop-alert.html](https://kishansavaliya.com/magento-2-price-drop-alert.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-price-drop-alert/issues](https://github.com/mage2sk/module-price-drop-alert/issues)
 
