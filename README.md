@@ -35,7 +35,7 @@ Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed 
 |---|---|
 | Magento Open Source | 2.4.4, 2.4.5, 2.4.6, 2.4.7, 2.4.8 |
 | Adobe Commerce | 2.4.4, 2.4.5, 2.4.6, 2.4.7, 2.4.8 |
-| PHP | 8.1, 8.2, 8.3, 8.4 |
+| PHP | 8.1, 8.2, 8.3, 8.4, 8.5 |
 | Themes | Hyva (Alpine.js template), Luma (vanilla JavaScript template) |
 
 Composer constraints on Magento packages: `magento/framework` ^103.0, `magento/module-catalog` ^104.0, `magento/module-configurable-product` ^100.4, `magento/module-customer` ^103.0, `magento/module-email` ^101.0, `magento/module-config` ^101.0, `magento/module-store` ^101.0, `magento/module-backend` ^102.0, `magento/module-ui` ^101.0.
@@ -43,7 +43,7 @@ Composer constraints on Magento packages: `magento/framework` ^103.0, `magento/m
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.4 to 2.4.8
-- PHP ~8.1.0, ~8.2.0, ~8.3.0 or ~8.4.0
+- PHP ~8.1.0, ~8.2.0, ~8.3.0, ~8.4.0 or ~8.5.0
 - `mage2kishan/module-core` ^1.0 (module `Panth_Core`, required; it provides the parent admin menu)
 - Magento cron must be running for the scheduled price check
 - The Hyva template uses `hyva.getFormKey()` and Alpine.js, both provided by the Hyva theme
